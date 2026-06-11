@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nostalgic-bell-81f23a34e5-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: nostalgic-bell-81f23a34e5
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
